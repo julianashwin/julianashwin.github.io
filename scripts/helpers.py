@@ -264,9 +264,12 @@ def render_editorial(roles: list) -> str:
             rows.append(f'<h3 class="mt-4">{label}</h3>')
             current_type = rtype
         since = f" (since {r['since']})" if r.get("since") else ""
+        outlet = _esc(r["outlet"])
+        if r.get("url"):
+            outlet = f'<a href="{_esc(r["url"])}">{outlet}</a>'
         rows.append(
             f'<div class="pub-entry">'
-            f'<div>{_esc(r["outlet"])}{since}</div>'
+            f'<div>{outlet}{since}</div>'
             f"</div>"
         )
     return "\n".join(rows)
