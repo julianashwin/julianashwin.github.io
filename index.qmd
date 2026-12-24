@@ -24,8 +24,16 @@ if profile.get('github'):
     links_html += f'<a href="https://github.com/{profile["github"]}">GitHub</a> &nbsp;'
 if profile.get('orcid'):
     links_html += f'<a href="https://orcid.org/{profile["orcid"]}">ORCID</a>'
+import os
+cv_html = ""
 if profile.get('cv_pdf'):
-    links_html += f' &nbsp;<a href="{profile["cv_pdf"]}">CV (PDF)</a>'
+    cv_path = profile["cv_pdf"]
+    # Version the link with the PDF's build time so browsers fetch the latest CV
+    cv_version = f"?v={int(os.path.getmtime(cv_path))}" if os.path.exists(cv_path) else ""
+    cv_html = (
+        f'<p style="margin:0 0 1rem"><a class="cv-button" href="{cv_path}{cv_version}">'
+        f'<i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)</a></p>'
+    )
 
 import os
 photo_path = 'assets/photo.jpg'
@@ -47,7 +55,8 @@ display(HTML(f"""
     <p style="color:var(--text-muted);margin:0">
       {profile.get('position','')} &nbsp;·&nbsp; {profile.get('institution','')}
     </p>
-    <p style="margin:0.5rem 0 1rem">{links_html}</p>
+    <p style="margin:0.5rem 0 0.75rem">{links_html}</p>
+    {cv_html}
     <div style="margin-bottom:1rem">{_md(profile.get('bio',''))}</div>
     {('<div><strong>Research interests</strong><ul style="margin:0.25rem 0 0">' + interests_html + '</ul></div>') if interests_html else ''}
   </div>

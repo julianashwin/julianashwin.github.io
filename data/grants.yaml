@@ -66,7 +66,7 @@
   funder: ""
   funder_short: ""
   amount: "40,000"
-  currency: "GBP"
+  currency: "USD"
   approx: true
   role: ""
   period_start: 2020
@@ -78,7 +78,7 @@
   funder: "Economic and Social Research Council"
   funder_short: "ESRC"
   amount: "150,000"
-  currency: "GBP"
+  currency: "USD"
   approx: true
   role: ""
   period_start: 2015
