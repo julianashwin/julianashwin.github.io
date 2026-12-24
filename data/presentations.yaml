@@ -70,8 +70,8 @@
 
 - title: "North East Universities Development Consortium (NEUDC)"
   type: "conference"
-  venue: "NEUDC"
-  location: "USA"
+  venue: "NEUDC (Northeastern University)"
+  location: "Boston, MA, USA"
   date: "2024-10"
 
 - title: "London Longevity Workshop"
@@ -112,11 +112,11 @@
   location: "Vienna, Austria"
   date: "2023-10"
 
-- title: "Computational and Financial Econometrics (CFE)"
+- title: "Computing in Economics and Finance (CEF)"
   type: "conference"
-  venue: "CFE"
+  venue: "Society for Computational Economics"
   location: "Nice, France"
-  date: "2023-06"
+  date: "2023-07"
 
 - title: "LSE Inequalities Institute Seminar"
   type: "seminar"
@@ -188,9 +188,9 @@
   location: "Belfast, UK"
   date: "2021-09"
 
-- title: "Computational Economics and Finance (CEF)"
+- title: "Computing in Economics and Finance (CEF)"
   type: "conference"
-  venue: "CEF"
+  venue: "Society for Computational Economics"
   location: "Tokyo, Japan (virtual)"
   date: "2021-07"
 
@@ -211,6 +211,13 @@
   venue: "EEA-ESEM"
   location: "Virtual"
   date: "2021-08"
+
+- title: "EcoMod Conference (International Conference on Economic Modeling and Data Science)"
+  type: "conference"
+  venue: "EcoMod"
+  location: ""
+  date: "2021"
+  cv_label: "EcoMod Conference"
 
 - title: "Methods and Measurement Conference"
   type: "conference"
@@ -258,21 +265,15 @@
 
 # ── 2019 ──────────────────────────────────────────────────────────────────────
 
-- title: "Computational and Financial Econometrics / Computational Statistics (CFE-CMStatistics)"
-  type: "conference"
-  venue: "CFE-CMStatistics"
-  location: "Iasi, Romania"
-  date: "2019-12"
-
 - title: "RES Junior Researchers Symposium"
   type: "conference"
   venue: "Royal Economic Society"
   location: "Warwick, UK"
   date: "2019-09"
 
-- title: "Computational Economics and Finance (CEF)"
+- title: "Computing in Economics and Finance (CEF)"
   type: "conference"
-  venue: "CEF"
+  venue: "Society for Computational Economics"
   location: "Ottawa, Canada"
   date: "2019-06"
 
@@ -290,8 +291,8 @@
 
 # ── 2018 ──────────────────────────────────────────────────────────────────────
 
-- title: "Computational and Financial Econometrics / Computational Statistics (CFE-CMStatistics)"
+- title: "International Conference on Computational Statistics (COMPSTAT)"
   type: "conference"
-  venue: "CFE-CMStatistics"
+  venue: "COMPSTAT"
   location: "Iasi, Romania"
-  date: "2018-12"
+  date: "2018-08"
