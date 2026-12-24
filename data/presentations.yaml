@@ -54,38 +54,6 @@
   location: "Philadelphia, PA, USA"
   date: "2026-01"
 
-# ── 2025 ──────────────────────────────────────────────────────────────────────
-
-- title: "CEPR Conference on the Economics of Ageing and Longevity"
-  type: "conference"
-  venue: "Centre for Economic Policy Research"
-  location: "London, UK"
-  date: "2025-09"
-
-- title: "North East Universities Development Consortium (NEUDC)"
-  type: "conference"
-  venue: "NEUDC"
-  location: "USA"
-  date: "2025-10"
-
-- title: "CEPR Conferences"
-  type: "conference"
-  venue: "Centre for Economic Policy Research"
-  location: ""
-  date: "2025-07"
-
-- title: "European Economic Association Annual Congress"
-  type: "conference"
-  venue: "EEA"
-  location: ""
-  date: "2025-08"
-
-- title: "Royal Economic Society Annual Conference"
-  type: "conference"
-  venue: "RES"
-  location: "UK"
-  date: "2025-04"
-
 # ── 2024 ──────────────────────────────────────────────────────────────────────
 
 - title: "OECD Economics Department Seminar"
