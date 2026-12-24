@@ -123,3 +123,20 @@ details .abstract-text {
   font-size: 0.9rem;
   flex-shrink: 0;
 }
+
+/* ── CV button on the home page ───────────────────────────────────── */
+a.cv-button {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a.cv-button:hover {
+  background: #fff;
+  color: var(--accent);
+}
