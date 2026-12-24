@@ -4,6 +4,44 @@
 
 # ── 2026 ──────────────────────────────────────────────────────────────────────
 
+- title: "CEPR Paris Symposium"
+  type: "conference"
+  venue: "Centre for Economic Policy Research (Sciences Po)"
+  location: "Paris, France"
+  date: "2026-12"
+  # 5 Dec 2026: presented "Prevention and Health Trajectories over the Life Cycle"
+  # (with Kastis, Scott, Spinnewijn); also chaired the "Ageing and Longevity" session.
+
+- title: "Netspar Pension Day"
+  type: "conference"
+  venue: "Netspar"
+  location: "Utrecht, Netherlands"
+  date: "2026-11"
+  # 19 Nov 2026: presented "The Value of Healthy Longevity and Increasing Returns to
+  # Tackling Ageing" (with Ellison, Scott); also chaired and discussed in
+  # "Work and health around retirement".
+
+- title: "EEA-ESEM Annual Congress"
+  type: "conference"
+  venue: "EEA-ESEM"
+  location: "Dublin, Ireland"
+  date: "2026-08"
+  # 17 Aug 2026, session "Consumption and Labour Market Dynamics".
+
+- title: "CEPR Conference on the Economics of Longevity and Ageing"
+  type: "conference"
+  venue: "Centre for Economic Policy Research"
+  location: "Cambridge, UK"
+  date: "2026-07"
+  # 9–11 Jul 2026, University of Cambridge.
+
+- title: "Royal Economic Society Annual Conference"
+  type: "conference"
+  venue: "RES"
+  location: "Newcastle, UK"
+  date: "2026-07"
+  # 6–8 Jul 2026, Newcastle University.
+
 - title: "Institute of Development Studies: Using AI for Qualitative Research (invited, online)"
   type: "invited"
   venue: "Institute of Development Studies"
